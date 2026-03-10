@@ -1,0 +1,29 @@
+﻿{
+  "schemaVersion": 1,
+  "id": "tacticalwheel",
+  "version": "${version}",
+  "name": "Tactical Wheel",
+  "description": "Radial hotbar switcher with a wheel menu.",
+  "authors": [ "Zzai" ],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/tacticalwheel/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      {
+        "adapter": "kotlin",
+        "value": "org.zzai.tacticalwheel.client.TacticalWheelModClient"
+      }
+    ]
+  },
+  "mixins": [
+    "tacticalwheel.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.2",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
